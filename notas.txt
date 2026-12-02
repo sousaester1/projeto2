@@ -1,2 +1,6 @@
 Linha 1 
+<<<<<<< HEAD
 Linha2 - Branch Funcionalidade1
+=======
+Linha2 - Branch Funcionalidade2
+>>>>>>> funcionalidade2
